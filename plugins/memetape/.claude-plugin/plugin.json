@@ -1,0 +1,17 @@
+{
+  "name": "memetape",
+  "version": "1.0.0",
+  "description": "Generate viral 9:16 AI trend videos, pet dance clips, and holiday group videos from photos using MemeTape MCP.",
+  "author": {
+    "name": "MemeTape",
+    "url": "https://memetape.com"
+  },
+  "homepage": "https://memetape.com/mcp",
+  "license": "MIT",
+  "mcpServers": {
+    "memetape": {
+      "type": "http",
+      "url": "https://memetape.com/mcp"
+    }
+  }
+}

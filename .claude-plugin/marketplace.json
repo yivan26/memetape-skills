@@ -1,0 +1,20 @@
+{
+  "name": "memetape-skills",
+  "owner": {
+    "name": "MemeTape",
+    "url": "https://memetape.com"
+  },
+  "metadata": {
+    "description": "Official MemeTape Claude Code skills and remote MCP connector for generating viral short-form AI videos from photos.",
+    "homepage": "https://memetape.com/mcp"
+  },
+  "plugins": [
+    {
+      "name": "memetape",
+      "source": "./plugins/memetape",
+      "description": "Browse trending TikTok, Reels & Shorts templates on MemeTape, upload photos, confirm credit costs, and render 9:16 MP4 videos directly from Claude.",
+      "version": "1.0.0",
+      "keywords": ["ai-video", "tiktok", "reels", "shorts", "mcp", "memetape", "viral-video"]
+    }
+  ]
+}
